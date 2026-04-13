@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Temperature</title>
+
+<style>
+
+body {
+font-family: Arial;
+background-color: #ffeaea;
+padding: 20px;
+}
+
+.card {
+background-color: white;
+padding: 15px;
+margin: 10px;
+border-radius: 8px;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<h1>Temperature Report</h1>
+
+{% for t in temps %}
+
+<div class="card">
+
+<h2>{{ t }} °C</h2>
+
+</div>
+
+{% endfor %}
+
+<h2>Average: {{ average }}</h2>
+
+<h2>Max: {{ max_temp }}</h2>
+
+<h2>Min: {{ min_temp }}</h2>
+
+</body>
+</html>
